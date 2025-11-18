@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Форма входа</title>
+</head>
+<style>
+    body {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    background: #34495e;
+}
+
+    .box {
+    width: 300px;
+    padding: 40px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: #191919;
+    text-align: center;
+    border-radius: 10px;
+
+}
+
+    .box:hover {
+    box-shadow: 1px 1px 10px 1px black;
+    transition: 0.45s;
+}
+
+    .box h1{
+    color: white;
+    text-transform: uppercase;
+    font-weight: 500px;
+}
+
+    .stroka {
+    border: 0;
+    background: none;
+    display: block;
+    margin: 20px auto;
+    text-align: center;
+    border: 2px solid #3498db;
+    padding: 14px 10px;
+    width: 200px;
+    outline: none;
+    color:white;
+    border-radius: 24px;
+    transition: 0.50s;
+}
+
+    .stroka:focus {
+    width: 220px;
+    border-color: #2ecc71;
+}
+
+    .button {
+    border: 0; 
+    background: none;
+    display: block;
+    margin: 20px auto;
+    text-align: center;
+    border: 2px solid #2ecc71;
+    padding: 14px 40px;
+    width: 200px;
+    outline: none;
+    color: white;
+    border-radius: 24px;
+    transition: 0.4s;
+    cursor: pointer;
+}
+
+    .button:hover {
+    background: #2ecc71;
+}
+</style>
+<body>
+    <form class="box">
+        <h1>Вход</h1>
+        <input class="stroka" type="text" name="" placeholder="Ваше имя">
+        <input class="stroka" type="text" name="" placeholder="Ваша фамилия">
+        <input class="stroka" type="email" name="" placeholder="Ваша почта">
+        <input class="button" type="submit"name="" value="Войти">
+    </form>
+</body>
+</html>
